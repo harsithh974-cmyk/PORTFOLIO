@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="AI-Powered Civic Issue Reporting System preview">
+  <rect width="640" height="380" fill="#EFF6FF" />
+  <rect x="28" y="24" width="584" height="332" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <rect x="28" y="24" width="584" height="42" rx="16" fill="#0A192F" />
+  <rect x="28" y="50" width="584" height="16" fill="#0A192F" />
+  <circle cx="52" cy="45" r="5" fill="#EF4444" />
+  <circle cx="70" cy="45" r="5" fill="#F59E0B" />
+  <circle cx="88" cy="45" r="5" fill="#10B981" />
+  <text x="116" y="49" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">CivicAI — Smart Issue Portal</text>
+
+  <!-- Map panel -->
+  <rect x="48" y="84" width="310" height="250" rx="12" fill="#F1F5F9" stroke="#E2E8F0" />
+  <path d="M48 160 L358 140 M48 245 L358 265 M140 84 L165 334 M260 84 L245 334" stroke="#CBD5E1" stroke-width="6" />
+  <circle cx="152" cy="156" r="14" fill="#2563EB" opacity="0.22" />
+  <circle cx="152" cy="156" r="7" fill="#2563EB" />
+  <circle cx="252" cy="216" r="14" fill="#EF4444" opacity="0.22" />
+  <circle cx="252" cy="216" r="7" fill="#EF4444" />
+  <circle cx="205" cy="260" r="14" fill="#10B981" opacity="0.22" />
+  <circle cx="205" cy="260" r="7" fill="#10B981" />
+
+  <!-- AI Classification Cards -->
+  <rect x="376" y="84" width="216" height="74" rx="10" fill="#EFF6FF" stroke="#BFDBFE" />
+  <rect x="392" y="100" width="96" height="10" rx="5" fill="#2563EB" />
+  <rect x="392" y="120" width="154" height="8" rx="4" fill="#1E293B" />
+  <rect x="392" y="136" width="110" height="7" rx="3.5" fill="#64748B" />
+
+  <rect x="376" y="172" width="216" height="74" rx="10" fill="#F8FAFC" stroke="#E2E8F0" />
+  <rect x="392" y="188" width="84" height="10" rx="5" fill="#0A192F" />
+  <rect x="392" y="208" width="166" height="8" rx="4" fill="#475569" />
+  <rect x="392" y="224" width="120" height="7" rx="3.5" fill="#94A3B8" />
+
+  <rect x="376" y="260" width="216" height="74" rx="10" fill="#0A192F" />
+  <rect x="392" y="278" width="118" height="10" rx="5" fill="#93C5FD" />
+  <rect x="392" y="298" width="150" height="8" rx="4" fill="#FFFFFF" />
+</svg>

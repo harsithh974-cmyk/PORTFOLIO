@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Human Resource Management System UI mockup">
+  <rect width="640" height="380" fill="#F1F5F9" />
+  <rect x="28" y="24" width="584" height="332" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" />
+  <!-- Sidebar -->
+  <rect x="28" y="24" width="146" height="332" rx="16" fill="#0A192F" />
+  <rect x="152" y="24" width="22" height="332" fill="#0A192F" />
+  <text x="48" y="56" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">HRMS Portal</text>
+  <rect x="44" y="76" width="110" height="28" rx="8" fill="#2563EB" />
+  <rect x="44" y="116" width="96" height="10" rx="5" fill="#94A3B8" />
+  <rect x="44" y="142" width="84" height="10" rx="5" fill="#94A3B8" />
+  <rect x="44" y="168" width="104" height="10" rx="5" fill="#94A3B8" />
+
+  <!-- KPI Header Cards -->
+  <rect x="194" y="44" width="124" height="72" rx="10" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="208" y="68" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#1D4ED8">EMPLOYEES</text>
+  <text x="208" y="98" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0A192F">128</text>
+
+  <rect x="330" y="44" width="124" height="72" rx="10" fill="#ECFDF5" stroke="#A7F3D0" />
+  <text x="344" y="68" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#047857">ATTENDANCE</text>
+  <text x="344" y="98" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#065F46">96%</text>
+
+  <rect x="466" y="44" width="124" height="72" rx="10" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="480" y="68" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#475569">LEAVE REQ</text>
+  <text x="480" y="98" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0A192F">7</text>
+
+  <!-- Employee Directory Table -->
+  <rect x="194" y="132" width="396" height="202" rx="12" fill="#F8FAFC" stroke="#E2E8F0" />
+  <rect x="210" y="150" width="364" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <circle cx="230" cy="168" r="9" fill="#2563EB" />
+  <rect x="248" y="164" width="90" height="8" rx="4" fill="#0A192F" />
+  <rect x="498" y="160" width="60" height="16" rx="8" fill="#DCFCE7" />
+
+  <rect x="210" y="196" width="364" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <circle cx="230" cy="214" r="9" fill="#1E3A8A" />
+  <rect x="248" y="210" width="104" height="8" rx="4" fill="#0A192F" />
+  <rect x="498" y="206" width="60" height="16" rx="8" fill="#DBEAFE" />
+
+  <rect x="210" y="242" width="364" height="36" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <circle cx="230" cy="260" r="9" fill="#2563EB" />
+  <rect x="248" y="256" width="82" height="8" rx="4" fill="#0A192F" />
+  <rect x="498" y="252" width="60" height="16" rx="8" fill="#DCFCE7" />
+
+  <rect x="210" y="288" width="364" height="32" rx="8" fill="#FFFFFF" stroke="#E2E8F0" />
+  <circle cx="230" cy="304" r="9" fill="#10B981" />
+  <rect x="248" y="300" width="96" height="8" rx="4" fill="#0A192F" />
+</svg>
